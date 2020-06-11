@@ -36,4 +36,8 @@ texts.test.edited = 'Test';
 
 ## Script Library
 
-[add a short summary of the most important scripts, describing its functions...]
+* __classes.js__ Music objects
+* __music-parser.js__ Music parser
+* __parser.js__ Text parser
+* __text-classes.js__ Text objects
+* __editor.js__ Controls GUI Editor and Workinput
