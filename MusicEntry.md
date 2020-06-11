@@ -77,10 +77,10 @@ All pitched items should be identified by note value followed immediately by pit
 
 ### Vertical position of unpitched items
 
-0 = 2nd leger line below staff
-2 = 1st leger line below staff
-4 = 1st staff line, etc.
-odd numbers = spaces
+0 = 2nd leger line below staff  
+2 = 1st leger line below staff  
+4 = 1st staff line, etc.  
+odd numbers = spaces  
 
 #### Dots
 
