@@ -3,10 +3,6 @@ Welcome to the JohannesTinctoris wiki!
 
 This is the documentation about the technical infrastructure of the Johannes Tinctoris project and website.
 
-## Setup
-
-To get the website running locally, make the content of this repository available via a webserver like Apache.
-
 ## Overview
 
 The website of "Johannes Tinctoris: Complete Theoretical Works" is found in: `./Tinctoris`
@@ -14,6 +10,15 @@ Its content is found within the folder structure matching the menu of the websit
 Every folder contains an index.html file.
 
 Apart from the texts section, every other section holds static content.
+
+## Encoding system
+
+The music examples are encoded in a special format.
+An overwiew of the features can be found here: [Music Entry|MusicEntry]
+
+## Setup
+
+To get the website running locally, make the content of this repository available via a webserver like Apache.
 
 ## Texts
 
