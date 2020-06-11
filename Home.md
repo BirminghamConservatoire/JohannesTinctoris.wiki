@@ -1,4 +1,3 @@
-Welcome to the JohannesTinctoris wiki!
 # JohannesTinctoris Wiki
 
 This is the documentation about the technical infrastructure of the Johannes Tinctoris project and website.
@@ -14,7 +13,7 @@ Apart from the texts section, every other section holds static content.
 ## Encoding system
 
 The music examples are encoded in a special format.
-An overwiew of the features can be found here: [Music Entry|MusicEntry]
+An overwiew of the features can be found here: [Music Entry](https://github.com/BirminghamConservatoire/JohannesTinctoris/wiki/MusicEntry)
 
 ## Setup
 
