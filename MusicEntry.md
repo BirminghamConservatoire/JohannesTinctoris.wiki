@@ -90,23 +90,26 @@ Dots of division or ambiguous dots should be spaced away from notes on either si
 
 #### Other unpitched items
 
+##### Rests
+
 Rest   
-* **P[note value, breve or less][numerical vertical position of space]**   
+**P[note value, breve or less][numerical vertical position of space]**   
 (e.g. `PS7`)  
-(Group) of longa rest(s)
-* **PL[numerical vertical position of lowest space]-[position of highest space][x[2|3] if called for]**
+
+(Group) of longa rest(s)   
+**PL[numerical vertical position of lowest space]-[position of highest space][x[2|3] if called for]**
 (e.g. `PL5-7`, `PL7-11x2`)
 
-Fermata  
+##### Fermata
 * **`*`** = fermata above note   
 [+ numerical vertical position if not the next space]  
 * **`-*`** = fermata below note [ditto] 
 
-Signum congruentiae
+##### Signum congruentiae
 * **`?`** = signum congruentiae above note [ditto]  
 * **`-?`** = signum congruentiae below note [ditto]
 
-Barlines  
+##### Barlines  
 * **|** = barline
 * **||** = double barline, etc.  
 
