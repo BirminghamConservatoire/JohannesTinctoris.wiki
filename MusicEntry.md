@@ -124,3 +124,6 @@ e.g. `2:5-7`
 * ^ = (in music) superimposed on preceding item; useful for podatus-style ligatures (e.g. `<lig>Ba ^Lc</lig>`) or ‘double stops’ (e.g. `Ba ^{full}Bc`), etc.
 * ^ = (in text) superscript (`^...^` if necessary);   
 * in variants, `[source siglum]^*` = original reading, `[siglum]^c` = corrected reading
+* `[-]` = adds horizontal space
+* `_` = reduces horizontal space
+
